@@ -4,7 +4,7 @@ A directory of browser-based knowledge games: geography, trivia, words, music, m
 Guessworld doesn't host any games. It links you to the original sites.
 
 - **Browse:** search, filter by category, format and price, and sort by popularity, newest or name.
-- **Random game:** roll the dice when you can't decide.
+- **Surprise me:** opens a random game when you can't decide.
 - **My games:** your most played, starred and recently played games, saved in your browser (localStorage). No account, no tracking, no backend.
 - A light theme by default, with a switch for the dark evening theme.
 
