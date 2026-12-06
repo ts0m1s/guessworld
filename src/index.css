@@ -1,0 +1,192 @@
+@import 'tailwindcss';
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Cozy: pale sage paper and warm ink by day, a green-charcoal evening by night. */
+:root {
+  --bg: #eef0e8;
+  --surface: #fbfaf6;
+  --surface-2: #e3e7dc;
+  --ink: #2d2a25;
+  --muted: #6a6459;
+  --line: #d6d9cd;
+  --accent: #2f6b4f;
+  --accent-ink: #fbfaf6;
+  --honey: #d99a2b;
+  --shadow: 45 42 37;
+  color-scheme: light;
+}
+
+.dark {
+  --bg: #1b1e1a;
+  --surface: #252923;
+  --surface-2: #30352d;
+  --ink: #ebe6da;
+  --muted: #a8a395;
+  --line: #3a4036;
+  --accent: #8cc4a2;
+  --accent-ink: #1b1e1a;
+  --honey: #e8b65a;
+  --shadow: 0 0 0;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-honey: var(--honey);
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-sans: 'Figtree', system-ui, sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-variation-settings:
+    'SOFT' 100,
+    'WONK' 0;
+  letter-spacing: -0.01em;
+}
+
+@layer components {
+  .panel {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    box-shadow:
+      0 1px 2px rgb(var(--shadow) / 0.06),
+      0 6px 18px -8px rgb(var(--shadow) / 0.14);
+  }
+  .lift {
+    transition:
+      box-shadow 180ms ease,
+      transform 180ms ease;
+  }
+  .lift:hover {
+    transform: translateY(-2px);
+    box-shadow:
+      0 2px 4px rgb(var(--shadow) / 0.06),
+      0 14px 28px -10px rgb(var(--shadow) / 0.22);
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    font-weight: 600;
+    padding: 0.55rem 1.05rem;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--ink);
+    cursor: pointer;
+    transition: background-color 150ms ease;
+  }
+  .btn:hover {
+    background: var(--surface-2);
+  }
+  .btn-primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--accent-ink);
+  }
+  .btn-primary:hover {
+    background: color-mix(in oklab, var(--accent) 88%, var(--ink));
+  }
+  .btn-sm {
+    font-size: 0.875rem;
+    padding: 0.35rem 0.8rem;
+  }
+
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.3rem 0.8rem;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--surface);
+    font-weight: 600;
+    font-size: 0.875rem;
+    cursor: pointer;
+  }
+  .chip:hover {
+    background: var(--surface-2);
+  }
+  .chip[aria-pressed='true'] {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: var(--bg);
+  }
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.1rem 0.55rem;
+    border-radius: 999px;
+    background: var(--surface-2);
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--muted);
+  }
+
+  .field {
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--ink);
+    padding: 0.6rem 1.1rem;
+  }
+
+  /* Game cover: a soft wash of the category colour with the site icon on a small tile. */
+  .cover {
+    display: grid;
+    place-items: center;
+    background: color-mix(in oklab, var(--cat) 16%, var(--surface));
+  }
+  .icon-tile {
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    background: #fff;
+    border-radius: 22%;
+    box-shadow:
+      0 1px 2px rgb(45 42 37 / 0.12),
+      0 4px 12px -4px rgb(45 42 37 / 0.2);
+  }
+  .icon-tile img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+  .letter-tile {
+    background: var(--cat);
+    color: #fff;
+    font-family: var(--font-display);
+    font-weight: 600;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
