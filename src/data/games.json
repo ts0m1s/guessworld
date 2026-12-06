@@ -1,0 +1,507 @@
+[
+  {
+    "id": "geoguessr",
+    "name": "GeoGuessr",
+    "url": "https://www.geoguessr.com",
+    "description": "You're dropped somewhere in Street View. Read the road signs, plants and plates, then pin your guess on the world map.",
+    "category": "geography",
+    "tags": [
+      "street-view",
+      "maps",
+      "competitive"
+    ],
+    "formats": [
+      "daily",
+      "unlimited",
+      "timed",
+      "multiplayer"
+    ],
+    "price": "freemium",
+    "account": "required",
+    "mobile": true,
+    "popularity": 5,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "seterra",
+    "name": "Seterra",
+    "url": "https://www.geoguessr.com/quiz/seterra",
+    "description": "Classic map quizzes: countries, capitals, states, rivers and more. Click the right spot on the map as fast as you can.",
+    "category": "geography",
+    "tags": [
+      "maps",
+      "capitals",
+      "countries",
+      "learning"
+    ],
+    "formats": [
+      "unlimited",
+      "timed"
+    ],
+    "price": "free",
+    "account": "optional",
+    "mobile": true,
+    "popularity": 4,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "worldle",
+    "name": "Worldle",
+    "url": "https://worldle.teuteuf.fr",
+    "description": "Name the country from its silhouette in six tries. Every miss tells you how far away and in which direction the answer is.",
+    "category": "geography",
+    "tags": [
+      "countries",
+      "shapes",
+      "maps"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 4,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "globle",
+    "name": "Globle",
+    "url": "https://globle-game.com",
+    "description": "Guess the mystery country. Each guess lights up on the globe, hotter the closer it is to the answer.",
+    "category": "geography",
+    "tags": [
+      "countries",
+      "globe",
+      "hot-cold"
+    ],
+    "formats": [
+      "daily",
+      "unlimited"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 4,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "travle",
+    "name": "Travle",
+    "url": "https://travle.earth",
+    "description": "Get from one country to another by naming the countries in between, in as few guesses as you can.",
+    "category": "geography",
+    "tags": [
+      "countries",
+      "borders",
+      "routes"
+    ],
+    "formats": [
+      "daily",
+      "unlimited"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 4,
+    "addedAt": "2026-12-06",
+    "featured": true
+  },
+  {
+    "id": "countryle",
+    "name": "Countryle",
+    "url": "https://countryle.com",
+    "description": "Guess the country. After each try you get clues about its continent, hemisphere, population and temperature.",
+    "category": "geography",
+    "tags": [
+      "countries",
+      "clues",
+      "deduction"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "tradle",
+    "name": "Tradle",
+    "url": "https://games.oec.world/en/tradle/",
+    "description": "Guess the country from a chart of what it exports. Made by the Observatory of Economic Complexity.",
+    "category": "geography",
+    "tags": [
+      "countries",
+      "economics",
+      "charts"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "maptap",
+    "name": "MapTap",
+    "url": "https://maptap.gg",
+    "description": "Five places a day. Tap where you think each one is on a 3D globe; the closer you get, the higher you score.",
+    "category": "geography",
+    "tags": [
+      "cities",
+      "globe",
+      "maps"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 4,
+    "addedAt": "2026-12-06",
+    "featured": true
+  },
+  {
+    "id": "flagle",
+    "name": "Flagle",
+    "url": "https://www.flagle.io",
+    "description": "Guess the country from its flag, revealed piece by piece as you guess.",
+    "category": "flags",
+    "tags": [
+      "flags",
+      "countries"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "timeguessr",
+    "name": "TimeGuessr",
+    "url": "https://timeguessr.com",
+    "description": "See a photo, then guess both where in the world it was taken and in which year.",
+    "category": "history",
+    "tags": [
+      "photos",
+      "years",
+      "maps"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 4,
+    "addedAt": "2026-12-06",
+    "featured": true
+  },
+  {
+    "id": "chronophoto",
+    "name": "Chronophoto",
+    "url": "https://www.chronophoto.app",
+    "description": "Guess the year a historical photo was taken. The closer your guess, the more points you get.",
+    "category": "history",
+    "tags": [
+      "photos",
+      "years"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "wikitrivia",
+    "name": "Wikitrivia",
+    "url": "https://wikitrivia.tomjwatson.com",
+    "description": "Place events, inventions and famous people on a timeline in the right order. Built from Wikipedia data.",
+    "category": "history",
+    "tags": [
+      "timeline",
+      "years",
+      "events"
+    ],
+    "formats": [
+      "unlimited"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "krillion",
+    "name": "Krillion",
+    "url": "https://krillion.io",
+    "description": "Seven trivia prompts, 25 seconds each. Any right answer scores, but the rarer your answer, the deeper you dive.",
+    "category": "trivia",
+    "tags": [
+      "rare-answers",
+      "general-knowledge",
+      "lists"
+    ],
+    "formats": [
+      "daily",
+      "timed"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 4,
+    "addedAt": "2026-12-06",
+    "featured": true
+  },
+  {
+    "id": "sporcle",
+    "name": "Sporcle",
+    "url": "https://www.sporcle.com",
+    "description": "A huge library of user-made quizzes on every topic, most of them timed name-them-all lists.",
+    "category": "trivia",
+    "tags": [
+      "quizzes",
+      "lists",
+      "general-knowledge"
+    ],
+    "formats": [
+      "unlimited",
+      "timed"
+    ],
+    "price": "freemium",
+    "account": "optional",
+    "mobile": true,
+    "popularity": 5,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "jetpunk",
+    "name": "JetPunk",
+    "url": "https://www.jetpunk.com",
+    "description": "Thousands of quizzes on geography, history and language, many of them timed type-the-answers lists.",
+    "category": "trivia",
+    "tags": [
+      "quizzes",
+      "lists",
+      "countries",
+      "general-knowledge"
+    ],
+    "formats": [
+      "unlimited",
+      "timed"
+    ],
+    "price": "free",
+    "account": "optional",
+    "mobile": true,
+    "popularity": 4,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "wordle",
+    "name": "Wordle",
+    "url": "https://www.nytimes.com/games/wordle/index.html",
+    "description": "Guess the five-letter word in six tries. Coloured tiles show which letters are right and where they go.",
+    "category": "words",
+    "tags": [
+      "letters",
+      "deduction"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "optional",
+    "mobile": true,
+    "popularity": 5,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "connections",
+    "name": "Connections",
+    "url": "https://www.nytimes.com/games/connections",
+    "description": "Sort 16 words into four groups that share a hidden link. Four mistakes and the game is over.",
+    "category": "words",
+    "tags": [
+      "groups",
+      "lateral-thinking"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "optional",
+    "mobile": true,
+    "popularity": 5,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "contexto",
+    "name": "Contexto",
+    "url": "https://contexto.me",
+    "description": "Find the secret word. Every guess is ranked by how close its meaning is to the answer.",
+    "category": "words",
+    "tags": [
+      "meaning",
+      "hot-cold"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 4,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "semantle",
+    "name": "Semantle",
+    "url": "https://semantle.com",
+    "description": "Guess the secret word by meaning. Each guess gets a similarity score, so you can feel your way closer.",
+    "category": "words",
+    "tags": [
+      "meaning",
+      "hot-cold"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "waffle",
+    "name": "Waffle",
+    "url": "https://wafflegame.net",
+    "description": "Untangle a waffle-shaped grid of six words by swapping letters, using as few swaps as possible.",
+    "category": "words",
+    "tags": [
+      "letters",
+      "grid"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "bandle",
+    "name": "Bandle",
+    "url": "https://bandle.app",
+    "description": "Guess the song as the instruments come in one by one, from the drums up to the full band.",
+    "category": "music",
+    "tags": [
+      "songs",
+      "audio"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "spotle",
+    "name": "Spotle",
+    "url": "https://spotle.io",
+    "description": "Guess the music artist, with clues about genre, nationality, debut year and more after every try.",
+    "category": "music",
+    "tags": [
+      "artists",
+      "clues",
+      "deduction"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "framed",
+    "name": "Framed",
+    "url": "https://framed.wtf",
+    "description": "Guess the movie from its frames, revealed one at a time with each wrong guess.",
+    "category": "movies",
+    "tags": [
+      "films",
+      "screenshots"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "nerdle",
+    "name": "Nerdle",
+    "url": "https://nerdlegame.com",
+    "description": "Wordle with numbers: find the hidden maths equation in six tries.",
+    "category": "math",
+    "tags": [
+      "equations",
+      "deduction"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "gamedle",
+    "name": "Gamedle",
+    "url": "https://www.gamedle.wtf",
+    "description": "Guess the video game from pixelated cover art and other clues that sharpen with every try.",
+    "category": "gaming",
+    "tags": [
+      "video-games",
+      "covers",
+      "screenshots"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-06"
+  }
+]

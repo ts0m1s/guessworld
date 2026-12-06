@@ -1,0 +1,47 @@
+[
+  {
+    "id": "geography",
+    "name": "Geography",
+    "color": "#1f9d63"
+  },
+  {
+    "id": "flags",
+    "name": "Flags & countries",
+    "color": "#dc3d43"
+  },
+  {
+    "id": "history",
+    "name": "History & time",
+    "color": "#c26a1f"
+  },
+  {
+    "id": "trivia",
+    "name": "Trivia & quizzes",
+    "color": "#7651f0"
+  },
+  {
+    "id": "words",
+    "name": "Words & language",
+    "color": "#d98b00"
+  },
+  {
+    "id": "music",
+    "name": "Music",
+    "color": "#d23b8c"
+  },
+  {
+    "id": "movies",
+    "name": "Movies & TV",
+    "color": "#2479d6"
+  },
+  {
+    "id": "math",
+    "name": "Maths & logic",
+    "color": "#0c9494"
+  },
+  {
+    "id": "gaming",
+    "name": "Video games",
+    "color": "#5360c9"
+  }
+]
