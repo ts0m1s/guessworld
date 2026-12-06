@@ -1,33 +1,9 @@
 import { useEffect } from 'react'
 import { NavLink, Outlet, useLocation, useMatch } from 'react-router-dom'
 import { randomGame } from '../lib/catalog'
-import { useLibrary, useStored } from '../lib/storage'
+import { useLibrary } from '../lib/storage'
 import { Icon } from './Icon'
-
-/** Light by default; a sliding sun/moon switch turns on the dark "evening" theme. */
-function ThemeToggle() {
-  const [theme, setTheme] = useStored<string>('gw:theme', 'light')
-  const dark = theme === 'dark' // anything else (incl. the old 'system' value) means light
-  useEffect(() => {
-    document.documentElement.classList.toggle('dark', dark)
-  }, [dark])
-  return (
-    <button
-      role="switch"
-      aria-checked={dark}
-      aria-label="Dark theme"
-      title={dark ? 'Switch to light theme' : 'Switch to dark theme'}
-      onClick={() => setTheme(dark ? 'light' : 'dark')}
-      className={`relative h-8 w-[3.75rem] shrink-0 cursor-pointer rounded-full border border-line transition-colors duration-300 ${dark ? 'bg-[#2c3a4a]' : 'bg-[#f3e2bd]'}`}
-    >
-      <span
-        className={`absolute left-[3px] top-[3px] grid h-6 w-6 place-items-center rounded-full bg-surface shadow transition-transform duration-300 ease-out ${dark ? 'translate-x-7 text-[#c9d4f0]' : 'text-honey'}`}
-      >
-        <Icon name={dark ? 'moon' : 'sun'} className="h-3.5 w-3.5" filled={dark} />
-      </span>
-    </button>
-  )
-}
+import { Lamp } from './Lamp'
 
 /** Picks a game and opens its site straight away. */
 export function RandomButton({ big = false }: { big?: boolean }) {
@@ -41,7 +17,7 @@ export function RandomButton({ big = false }: { big?: boolean }) {
   return (
     <button className={`btn ${big ? 'btn-primary' : 'btn-sm'}`} onClick={play} title="Open a random game in a new tab">
       <Icon name="dice" />
-      Random game
+      Surprise me
     </button>
   )
 }
@@ -74,7 +50,10 @@ export function Layout() {
             </NavLink>
           </nav>
           <div className="ml-auto flex items-center gap-3">
-            <ThemeToggle />
+            {/* the lamp hangs from the header's top edge, so its slot spans the header's padding */}
+            <div className="relative -my-3 w-8 self-stretch">
+              <Lamp />
+            </div>
             <RandomButton />
           </div>
         </div>

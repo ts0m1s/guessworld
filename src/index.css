@@ -170,11 +170,121 @@ body {
     object-fit: contain;
   }
   .letter-tile {
+    container-type: size;
     background: var(--cat);
     color: #fff;
     font-family: var(--font-display);
     font-weight: 600;
+    line-height: 1;
   }
+  .letter-tile span {
+    font-size: 58cqh; /* scales with the tile, from the small category stacks to the details page */
+  }
+}
+
+/* ---------- Lamp (src/components/Lamp.tsx) ----------
+   .rope-frame never moves; the rope swings inside it. The frame carries the view-transition name,
+   so during the theme reveal the lamp keeps drawing live on top instead of as a frozen snapshot. */
+.rope-frame {
+  view-transition-name: lamp;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 30;
+  width: 2rem;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.rope {
+  transform-origin: top center;
+}
+.rope__pull {
+  position: relative;
+  padding-top: 3.6rem; /* the knob hangs just below the header */
+}
+.rope__cord {
+  position: absolute;
+  top: -5rem; /* runs past the top of the window, so pulling never shows its end */
+  bottom: 2rem;
+  left: 50%;
+  width: 1.5px;
+  margin-left: -0.75px;
+  background: var(--muted);
+}
+.theme-toggle {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--honey);
+  box-shadow: 0 4px 10px -4px rgb(var(--shadow) / 0.3);
+  cursor: grab;
+  touch-action: none;
+  transition:
+    border-color 0.2s,
+    color 0.2s;
+}
+.theme-toggle:active {
+  cursor: grabbing;
+}
+.theme-toggle:hover {
+  border-color: var(--honey);
+}
+.dark .theme-toggle {
+  color: #d7def5;
+}
+.theme-toggle svg {
+  width: 18px;
+  height: 18px;
+  overflow: visible;
+}
+.theme-toggle__core,
+.theme-toggle__rays {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.theme-toggle__core,
+.theme-toggle__cut,
+.theme-toggle__rays {
+  transition:
+    transform 0.55s cubic-bezier(0.5, 1.5, 0.45, 1),
+    opacity 0.35s ease;
+}
+/* Light: a small sun with rays; the moon's bite waits off to the side. */
+.theme-toggle__core {
+  transform: scale(0.55);
+}
+.theme-toggle__cut {
+  transform: translate(16px, -16px);
+}
+/* Dark: the sun grows, the bite slides in to make a crescent, the rays spin away. */
+.dark .theme-toggle__core {
+  transform: scale(1);
+}
+.dark .theme-toggle__cut {
+  transform: translate(5px, -5px);
+}
+.dark .theme-toggle__rays {
+  opacity: 0;
+  transform: rotate(-90deg) scale(0.4);
+}
+
+/* The theme reveal: the new theme grows as a circle from the knob (animated in Lamp.tsx). */
+::view-transition-old(lamp) {
+  display: none;
+}
+::view-transition-new(lamp),
+::view-transition-group(lamp) {
+  animation: none;
+}
+.theme-switching::view-transition-old(root),
+.theme-switching::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
 }
 
 :focus-visible {

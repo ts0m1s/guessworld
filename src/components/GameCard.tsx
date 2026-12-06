@@ -15,8 +15,8 @@ export function GameIcon({ game, className = 'h-14 w-14' }: { game: Game; classN
       <img src={icon} alt="" loading="lazy" decoding="async" />
     </span>
   ) : (
-    <span className={`icon-tile letter-tile text-2xl ${className}`} style={catStyle(game)} aria-hidden="true">
-      {game.name[0]}
+    <span className={`icon-tile letter-tile ${className}`} style={catStyle(game)} aria-hidden="true">
+      <span>{game.name[0]}</span>
     </span>
   )
 }
