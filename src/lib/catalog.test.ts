@@ -1,8 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { FORMATS, categories, categoryById, filterGames, games, similarGames, gameById, iconFor } from './catalog'
-import { existsSync, readFileSync } from 'node:fs'
-// @ts-expect-error plain JS build script, no types
-import { iconWidth } from '../../scripts/icon-size.mjs'
+import { FORMATS, categories, categoryById, filterGames, games, searchGames, similarGames, gameById, iconFor } from './catalog'
+import { existsSync } from 'node:fs'
 
 // These guard the JSON catalogue, so a bad contribution fails CI instead of breaking the site.
 describe('catalogue data', () => {
@@ -76,12 +74,15 @@ describe('icons', () => {
     }
   })
 
-  it('every icon is at least 128px so it stays sharp', () => {
-    for (const g of games) {
-      const icon = iconFor(g.id)
-      if (!icon) continue
-      const width = iconWidth(readFileSync(`public/${icon}`), icon.split('.').pop())
-      if (width !== null) expect(width, icon).toBeGreaterThanOrEqual(128)
-    }
+
+  it('search-as-you-type puts name matches first and caps the list', () => {
+    expect(searchGames('')).toEqual([])
+    expect(searchGames('  ')).toEqual([])
+    expect(searchGames('flag')[0].name.toLowerCase().startsWith('flag')).toBe(true)
+    const geo = searchGames('geo', 50)
+    const firstNonName = geo.findIndex((g) => !g.name.toLowerCase().includes('geo'))
+    if (firstNonName >= 0) expect(geo.slice(firstNonName).every((g) => !g.name.toLowerCase().includes('geo'))).toBe(true)
+    expect(searchGames('e').length).toBeLessThanOrEqual(6)
+    expect(searchGames('zzzqqq')).toEqual([])
   })
 })

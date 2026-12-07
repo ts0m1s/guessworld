@@ -1,32 +1,13 @@
 import { useEffect } from 'react'
-import { NavLink, Outlet, useLocation, useMatch } from 'react-router-dom'
-import { randomGame } from '../lib/catalog'
-import { useLibrary } from '../lib/storage'
-import { Icon } from './Icon'
+import { NavLink, Outlet, useLocation } from 'react-router-dom'
 import { Lamp } from './Lamp'
-
-/** Picks a game and opens its site straight away. */
-export function RandomButton({ big = false }: { big?: boolean }) {
-  const { recordPlay } = useLibrary()
-  const id = useMatch('/game/:id')?.params.id // never the game whose info page you're on
-  const play = () => {
-    const game = randomGame(id)
-    recordPlay(game.id)
-    window.open(game.url, '_blank', 'noopener,noreferrer')
-  }
-  return (
-    <button className={`btn ${big ? 'btn-primary' : 'btn-sm'}`} onClick={play} title="Open a random game in a new tab">
-      <Icon name="dice" />
-      Surprise me
-    </button>
-  )
-}
 
 const navClass = ({ isActive }: { isActive: boolean }) =>
   `rounded-full px-3 py-1.5 font-semibold ${isActive ? 'bg-surface-2' : 'text-muted hover:text-ink'}`
 
 export function Layout() {
   const { pathname } = useLocation()
+  const isHome = pathname === '/'
   useEffect(() => {
     window.scrollTo(0, 0) // braces matter: scrollTo returns a Promise in new Chrome, which React would treat as cleanup
   }, [pathname])
@@ -49,12 +30,11 @@ export function Layout() {
               My games
             </NavLink>
           </nav>
-          <div className="ml-auto flex items-center gap-3">
-            {/* the lamp hangs from the header's top edge, so its slot spans the header's padding */}
-            <div className="relative -my-3 w-8 self-stretch">
+          <div className="ml-auto flex items-center">
+            {/* hangs from the header's top edge; on the home page (tablet and up) the hero has its own long lamp */}
+            <div className={`lamp-slot ${isHome ? 'md:hidden' : ''}`}>
               <Lamp />
             </div>
-            <RandomButton />
           </div>
         </div>
       </header>

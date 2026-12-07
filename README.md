@@ -49,7 +49,6 @@ All games live in [`src/data/games.json`](src/data/games.json). Add an object li
 | `price` | `free`, `freemium` or `paid` |
 | `account` | `none`, `optional` or `required` |
 | `popularity` | 1–5, a hand-set estimate (there's no backend to measure it) |
-| `featured` | optional, `true` to show it in Featured on the home page |
 | `difficulty` | optional: `easy`, `medium` or `hard` |
 
 Then fetch its site icon and run the tests:

@@ -20,7 +20,6 @@ export type Game = {
   /** Hand-set 1–5; there is no backend to measure real popularity. */
   popularity: number
   addedAt: string
-  featured?: boolean
 }
 
 export type Category = { id: string; name: string; color: string }
@@ -55,6 +54,16 @@ export function filterGames(list: Game[], query: Query): Game[] {
       return haystack.includes(q)
     })
     .sort(sorters[query.sort ?? 'popular'])
+}
+
+/** Search-as-you-type: names that start with the query first, then names containing it, then any other match. */
+export function searchGames(q: string, n = 6): Game[] {
+  const needle = q.trim().toLowerCase()
+  if (!needle) return []
+  const rank = (g: Game) => (g.name.toLowerCase().startsWith(needle) ? 0 : g.name.toLowerCase().includes(needle) ? 1 : 2)
+  return filterGames(games, { q: needle })
+    .sort((a, b) => rank(a) - rank(b)) // stable, so popularity still orders each group
+    .slice(0, n)
 }
 
 /** Same category weighs most, then shared tags, then shared formats. */

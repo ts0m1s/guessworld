@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react'
+import { useEffect, useId, useRef } from 'react'
 import { useStored } from '../lib/storage'
 
 // A lamp pull hanging from the top of the header (ported from the portfolio's rope).
@@ -49,6 +49,7 @@ export function Lamp() {
   const swingRef = useRef<HTMLDivElement>(null)
   const pullRef = useRef<HTMLDivElement>(null)
   const buttonRef = useRef<HTMLButtonElement>(null)
+  const maskId = `lamp-mask-${useId()}` // the header and home-page lamps can both be mounted
 
   useEffect(() => {
     document.documentElement.classList.toggle('dark', dark)
@@ -163,11 +164,11 @@ export function Lamp() {
             title="Pull me"
           >
             <svg viewBox="0 0 24 24" aria-hidden="true">
-              <mask id="lamp-mask">
+              <mask id={maskId}>
                 <rect width="24" height="24" fill="#fff" />
                 <circle className="theme-toggle__cut" cx="12" cy="12" r="7" fill="#000" />
               </mask>
-              <circle className="theme-toggle__core" cx="12" cy="12" r="9" fill="currentColor" mask="url(#lamp-mask)" />
+              <circle className="theme-toggle__core" cx="12" cy="12" r="9" fill="currentColor" mask={`url(#${maskId})`} />
               <path
                 className="theme-toggle__rays"
                 d="M12 .5v2.2M12 21.3v2.2M3.9 3.9l1.6 1.6M18.5 18.5l1.6 1.6M.5 12h2.2M21.3 12h2.2M3.9 20.1l1.6-1.6M18.5 5.5l1.6-1.6"
