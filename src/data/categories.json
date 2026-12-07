@@ -43,5 +43,15 @@
     "id": "gaming",
     "name": "Video games",
     "color": "#5360c9"
+  },
+  {
+    "id": "sports",
+    "name": "Sports",
+    "color": "#475569"
+  },
+  {
+    "id": "nature",
+    "name": "Science & nature",
+    "color": "#65a30d"
   }
 ]

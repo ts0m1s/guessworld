@@ -104,8 +104,7 @@
     "account": "none",
     "mobile": true,
     "popularity": 4,
-    "addedAt": "2026-12-06",
-    "featured": true
+    "addedAt": "2026-12-06"
   },
   {
     "id": "countryle",
@@ -165,8 +164,7 @@
     "account": "none",
     "mobile": true,
     "popularity": 4,
-    "addedAt": "2026-12-06",
-    "featured": true
+    "addedAt": "2026-12-06"
   },
   {
     "id": "flagle",
@@ -205,8 +203,7 @@
     "account": "none",
     "mobile": true,
     "popularity": 4,
-    "addedAt": "2026-12-06",
-    "featured": true
+    "addedAt": "2026-12-06"
   },
   {
     "id": "chronophoto",
@@ -266,8 +263,7 @@
     "account": "none",
     "mobile": true,
     "popularity": 4,
-    "addedAt": "2026-12-06",
-    "featured": true
+    "addedAt": "2026-12-06"
   },
   {
     "id": "sporcle",
@@ -503,5 +499,1210 @@
     "mobile": true,
     "popularity": 3,
     "addedAt": "2026-12-06"
+  },
+  {
+    "id": "factmap",
+    "name": "FactMap",
+    "url": "https://www.factmap.world",
+    "description": "Five facts a day: where a treaty was signed, where a band formed. Drop a pin on the world map for each; the closer, the more points.",
+    "category": "geography",
+    "tags": [
+      "maps",
+      "general-knowledge",
+      "pin-drop"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "openguessr",
+    "name": "OpenGuessr",
+    "url": "https://openguessr.com",
+    "description": "A free take on the Street View guessing game: look around, then pin where you think you are. Unlimited rounds and multiplayer.",
+    "category": "geography",
+    "tags": [
+      "street-view",
+      "maps"
+    ],
+    "formats": [
+      "unlimited",
+      "multiplayer"
+    ],
+    "price": "free",
+    "account": "optional",
+    "mobile": true,
+    "popularity": 4,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "worldguessr",
+    "name": "WorldGuessr",
+    "url": "https://www.worldguessr.com",
+    "description": "Free Street View guessing with unlimited rounds and multiplayer modes to play against friends.",
+    "category": "geography",
+    "tags": [
+      "street-view",
+      "maps",
+      "competitive"
+    ],
+    "formats": [
+      "unlimited",
+      "multiplayer"
+    ],
+    "price": "free",
+    "account": "optional",
+    "mobile": true,
+    "popularity": 4,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "geotastic",
+    "name": "Geotastic",
+    "url": "https://geotastic.net",
+    "description": "A crowdfunded geo quiz built for playing with friends at the same time: Street View, maps and lots of custom modes.",
+    "category": "geography",
+    "tags": [
+      "street-view",
+      "maps",
+      "competitive"
+    ],
+    "formats": [
+      "unlimited",
+      "multiplayer"
+    ],
+    "price": "free",
+    "account": "optional",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "geogrid",
+    "name": "GeoGrid",
+    "url": "https://www.geogridgame.com",
+    "description": "A 3×3 grid of geography clues: name a country that fits both its row and its column. Rarer answers score better.",
+    "category": "geography",
+    "tags": [
+      "countries",
+      "grid",
+      "rare-answers"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "optional",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "capitalle",
+    "name": "Capitalle",
+    "url": "https://capitalle.app",
+    "description": "A handful of quick daily puzzles, led by guessing the capital city, with the same set for everyone each day.",
+    "category": "geography",
+    "tags": [
+      "capitals",
+      "countries"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 2,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "globle-capitals",
+    "name": "Globle: Capitals",
+    "url": "https://globle-capitals.com",
+    "description": "Globle for capital cities: every guess shows on the globe, coloured warmer the closer you get to the mystery capital.",
+    "category": "geography",
+    "tags": [
+      "capitals",
+      "maps",
+      "hot-cold"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 2,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "statele",
+    "name": "Statele",
+    "url": "https://statele.teuteuf.fr",
+    "description": "Name the US state from its outline. Wrong guesses show how far away and in which direction it is.",
+    "category": "geography",
+    "tags": [
+      "usa",
+      "shapes",
+      "maps"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 2,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "wheretaken",
+    "name": "WhereTaken",
+    "url": "https://wheretaken.teuteuf.fr",
+    "description": "Guess the country from a single photo, then take on three bonus rounds about it.",
+    "category": "geography",
+    "tags": [
+      "photos",
+      "countries"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "whentaken",
+    "name": "WhenTaken",
+    "url": "https://whentaken.com",
+    "description": "See a photo and guess both where and when it was taken. Fashion, cars and signs are your clues.",
+    "category": "history",
+    "tags": [
+      "photos",
+      "years",
+      "maps"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "factle",
+    "name": "Factle",
+    "url": "https://frontofficesports.com/trivia/factle/",
+    "description": "One question, five answers, and you have to put them in the right order. A new list every day.",
+    "category": "trivia",
+    "tags": [
+      "lists",
+      "ranking",
+      "general-knowledge"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "thrice",
+    "name": "Thrice",
+    "url": "https://thrice.geekswhodrink.com",
+    "description": "Daily trivia from Geeks Who Drink: each question comes with three clues, and you score more the fewer you need.",
+    "category": "trivia",
+    "tags": [
+      "clues",
+      "general-knowledge"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "wiki-game",
+    "name": "The Wiki Game",
+    "url": "https://www.thewikigame.com",
+    "description": "Race from one Wikipedia article to another using only the links inside them, against other players.",
+    "category": "trivia",
+    "tags": [
+      "wikipedia",
+      "racing",
+      "links"
+    ],
+    "formats": [
+      "unlimited",
+      "timed",
+      "multiplayer"
+    ],
+    "price": "free",
+    "account": "optional",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "wikispeedruns",
+    "name": "Wikipedia Speedruns",
+    "url": "https://wikispeedruns.com",
+    "description": "Get from one Wikipedia article to a target article in as few clicks, or as little time, as you can.",
+    "category": "trivia",
+    "tags": [
+      "wikipedia",
+      "racing",
+      "links"
+    ],
+    "formats": [
+      "unlimited",
+      "timed"
+    ],
+    "price": "free",
+    "account": "optional",
+    "mobile": true,
+    "popularity": 2,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "costcodle",
+    "name": "Costcodle",
+    "url": "https://costcodle.com",
+    "description": "Guess the price of a Costco item in six tries. Get within 5% and you win.",
+    "category": "trivia",
+    "tags": [
+      "prices",
+      "higher-lower"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 2,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "redactle",
+    "name": "Redactle",
+    "url": "https://redactle.net",
+    "description": "A whole Wikipedia article, blacked out. Guess words to uncover it until you can name its title.",
+    "category": "words",
+    "tags": [
+      "wikipedia",
+      "deduction"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "strands",
+    "name": "Strands",
+    "url": "https://www.nytimes.com/games/strands",
+    "description": "Find the theme words hidden in a grid of letters, plus the spangram that runs across the whole board.",
+    "category": "words",
+    "tags": [
+      "word-search",
+      "themes"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "optional",
+    "mobile": true,
+    "popularity": 4,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "spelling-bee",
+    "name": "Spelling Bee",
+    "url": "https://www.nytimes.com/puzzles/spelling-bee",
+    "description": "Make as many words as you can from seven letters, always using the centre one. Find the word that uses them all.",
+    "category": "words",
+    "tags": [
+      "letters",
+      "anagrams"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "freemium",
+    "account": "optional",
+    "mobile": true,
+    "popularity": 4,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "letter-boxed",
+    "name": "Letter Boxed",
+    "url": "https://www.nytimes.com/puzzles/letter-boxed",
+    "description": "Chain words from letters around a square, never using two from the same side in a row, until every letter is used.",
+    "category": "words",
+    "tags": [
+      "letters",
+      "chains"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "optional",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "squaredle",
+    "name": "Squaredle",
+    "url": "https://squaredle.app",
+    "description": "A daily word search where words snake through a grid of letters in any direction.",
+    "category": "words",
+    "tags": [
+      "word-search",
+      "letters"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "quordle",
+    "name": "Quordle",
+    "url": "https://www.merriam-webster.com/games/quordle/",
+    "description": "Four Wordles at once, with nine guesses to solve them all.",
+    "category": "words",
+    "tags": [
+      "letters",
+      "deduction"
+    ],
+    "formats": [
+      "daily",
+      "unlimited"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 4,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "octordle",
+    "name": "Octordle",
+    "url": "https://www.merriam-webster.com/games/octordle/",
+    "description": "Eight Wordles at once, with thirteen guesses to solve them all.",
+    "category": "words",
+    "tags": [
+      "letters",
+      "deduction"
+    ],
+    "formats": [
+      "daily",
+      "unlimited"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "absurdle",
+    "name": "Absurdle",
+    "url": "https://qntm.org/files/absurdle/absurdle.html",
+    "description": "Wordle where the game cheats: it changes the answer to dodge every guess, and you have to corner it.",
+    "category": "words",
+    "tags": [
+      "letters",
+      "deduction"
+    ],
+    "formats": [
+      "unlimited"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 2,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "wordiply",
+    "name": "Wordiply",
+    "url": "https://www.wordiply.com",
+    "description": "The Guardian's word game: you're given a few letters and have to find the longest word that contains them.",
+    "category": "words",
+    "tags": [
+      "letters",
+      "long-words"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 2,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "songless",
+    "name": "Songless",
+    "url": "https://www.lessgames.com/songless",
+    "description": "Name the song from a split second of audio. Each wrong guess lets you hear a little more.",
+    "category": "music",
+    "tags": [
+      "songs",
+      "audio"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "cine2nerdle",
+    "name": "Cine2Nerdle",
+    "url": "https://www.cinenerdle2.app",
+    "description": "Film-knowledge grid puzzles: fill each square with a movie that fits its clues. Daily, or against friends.",
+    "category": "movies",
+    "tags": [
+      "films",
+      "grid",
+      "actors"
+    ],
+    "formats": [
+      "daily",
+      "multiplayer"
+    ],
+    "price": "free",
+    "account": "optional",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "actorle",
+    "name": "Actorle",
+    "url": "https://actorle.com",
+    "description": "Guess the mystery actor from their filmography: titles are hidden, but genres, years and ratings show.",
+    "category": "movies",
+    "tags": [
+      "actors",
+      "films"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "box-office-game",
+    "name": "Box Office Game",
+    "url": "https://boxofficega.me",
+    "description": "Guess the top films at the box office for a given weekend.",
+    "category": "movies",
+    "tags": [
+      "films",
+      "box-office"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 2,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "emovi",
+    "name": "Emovi",
+    "url": "https://emovi.teuteuf.fr",
+    "description": "Guess the movie from a handful of emoji.",
+    "category": "movies",
+    "tags": [
+      "films",
+      "emoji"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 2,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "mathler",
+    "name": "Mathler",
+    "url": "https://www.mathler.com",
+    "description": "Find the hidden equation that equals the day's number in six tries. Tiles show which numbers and signs are right.",
+    "category": "math",
+    "tags": [
+      "equations",
+      "deduction"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "guessthegame",
+    "name": "GuessThe.Game",
+    "url": "https://guessthe.game",
+    "description": "Name the video game from screenshots, with a new one revealed after each wrong guess.",
+    "category": "gaming",
+    "tags": [
+      "video-games",
+      "screenshots"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 4,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "pokedle",
+    "name": "Pokédle",
+    "url": "https://pokedle.net",
+    "description": "Guess the Pokémon of the day from clues that narrow down with every try, plus silhouette and card modes.",
+    "category": "gaming",
+    "tags": [
+      "pokemon",
+      "deduction"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "squirdle",
+    "name": "Squirdle",
+    "url": "https://squirdle.fireblend.com",
+    "description": "Pokémon Wordle: each guess tells you whether the mystery Pokémon's type, generation, height and weight are higher or lower.",
+    "category": "gaming",
+    "tags": [
+      "pokemon",
+      "deduction",
+      "higher-lower"
+    ],
+    "formats": [
+      "daily",
+      "unlimited"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 2,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "pokedoku",
+    "name": "PokeDoku",
+    "url": "https://pokedoku.com",
+    "description": "A 3×3 grid where every square needs a Pokémon that fits both its row and column clues.",
+    "category": "gaming",
+    "tags": [
+      "pokemon",
+      "grid",
+      "rare-answers"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "loldle",
+    "name": "LoLdle",
+    "url": "https://loldle.net",
+    "description": "Guess the League of Legends champion from clues, quotes, emoji and ability icons.",
+    "category": "gaming",
+    "tags": [
+      "league-of-legends",
+      "deduction"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "minute-cryptic",
+    "name": "Minute Cryptic",
+    "url": "https://www.minutecryptic.com",
+    "description": "One cryptic crossword clue a day, meant to take about a minute. Hints help you along, and free guides teach how cryptic clues work.",
+    "category": "words",
+    "tags": [
+      "cryptic",
+      "crosswords",
+      "wordplay"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "optional",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-06"
+  },
+  {
+    "id": "immaculate-grid",
+    "name": "Immaculate Grid",
+    "url": "https://www.sports-reference.com/immaculate-grid/",
+    "description": "A 3×3 grid of teams and achievements: name a player who fits each row and column. Rarer picks score better. Baseball first, with other sports too.",
+    "category": "sports",
+    "tags": [
+      "grid",
+      "players",
+      "rare-answers"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 5,
+    "addedAt": "2026-12-07"
+  },
+  {
+    "id": "poeltl",
+    "name": "Poeltl",
+    "url": "https://poeltl.nbpa.com",
+    "description": "Guess the mystery NBA player in eight tries, using team, position, height, age and jersey number clues.",
+    "category": "sports",
+    "tags": [
+      "basketball",
+      "players",
+      "deduction"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 4,
+    "addedAt": "2026-12-07"
+  },
+  {
+    "id": "weddle",
+    "name": "Weddle",
+    "url": "https://www.weddlegame.com",
+    "description": "The NFL version of the mystery-player game: each guess shows how close you are on team, position, age and number.",
+    "category": "sports",
+    "tags": [
+      "american-football",
+      "players",
+      "deduction"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-07"
+  },
+  {
+    "id": "who-are-ya",
+    "name": "Who Are Ya?",
+    "url": "https://playfootball.games/who-are-ya/",
+    "description": "Name the footballer from Europe's top leagues. Each guess reveals clues about nationality, club, position and age.",
+    "category": "sports",
+    "tags": [
+      "football",
+      "players",
+      "deduction"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 4,
+    "addedAt": "2026-12-07"
+  },
+  {
+    "id": "sportsdle",
+    "name": "Sportsdle",
+    "url": "https://www.sportsdle.com",
+    "description": "Eight daily guessing games in one place: hockey, American and college football, basketball, baseball, soccer, F1 and more.",
+    "category": "sports",
+    "tags": [
+      "players",
+      "deduction",
+      "grid"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 2,
+    "addedAt": "2026-12-07"
+  },
+  {
+    "id": "factle-sports",
+    "name": "Factle Sports",
+    "url": "https://frontofficesports.com/trivia/factle-sports/",
+    "description": "Factle for sports fans: one question, five answers, and you have to rank them in the right order.",
+    "category": "sports",
+    "tags": [
+      "lists",
+      "ranking"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-07"
+  },
+  {
+    "id": "connections-sports",
+    "name": "Connections: Sports Edition",
+    "url": "https://www.nytimes.com/athletic/connections-sports-edition/",
+    "description": "Sort 16 sports names and terms into four groups that share a hidden link. From The Athletic.",
+    "category": "sports",
+    "tags": [
+      "groups",
+      "lateral-thinking"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "optional",
+    "mobile": true,
+    "popularity": 4,
+    "addedAt": "2026-12-07"
+  },
+  {
+    "id": "metazooa",
+    "name": "Metazooa",
+    "url": "https://metazooa.com",
+    "description": "Find the mystery animal. Every guess is placed on the tree of life, showing how closely it's related to the answer.",
+    "category": "nature",
+    "tags": [
+      "animals",
+      "biology",
+      "tree-of-life"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-07"
+  },
+  {
+    "id": "metaflora",
+    "name": "Metaflora",
+    "url": "https://flora.metazooa.com",
+    "description": "Metazooa for plants: guess the mystery plant, and each guess shows where it branches off on the tree of life.",
+    "category": "nature",
+    "tags": [
+      "plants",
+      "biology",
+      "tree-of-life"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 2,
+    "addedAt": "2026-12-07"
+  },
+  {
+    "id": "trivia-crack",
+    "name": "Trivia Crack",
+    "url": "https://play.triviacrack.com",
+    "description": "Spin the wheel and answer multiple-choice questions across six categories, against friends or strangers.",
+    "category": "trivia",
+    "tags": [
+      "multiple-choice",
+      "general-knowledge",
+      "competitive"
+    ],
+    "formats": [
+      "unlimited",
+      "multiplayer"
+    ],
+    "price": "freemium",
+    "account": "optional",
+    "mobile": true,
+    "popularity": 5,
+    "addedAt": "2026-12-07"
+  },
+  {
+    "id": "britannica-quizzes",
+    "name": "Britannica Quizzes",
+    "url": "https://www.britannica.com/quiz/browse",
+    "description": "Short multiple-choice quizzes from the encyclopedia on history, science, geography, culture and more.",
+    "category": "trivia",
+    "tags": [
+      "multiple-choice",
+      "general-knowledge",
+      "encyclopedia"
+    ],
+    "formats": [
+      "unlimited"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-07"
+  },
+  {
+    "id": "freerice",
+    "name": "Freerice",
+    "url": "https://freerice.com",
+    "description": "Endless multiple-choice questions on vocabulary, geography, art and more. Every right answer helps the UN World Food Programme feed people.",
+    "category": "trivia",
+    "tags": [
+      "multiple-choice",
+      "vocabulary",
+      "charity"
+    ],
+    "formats": [
+      "unlimited"
+    ],
+    "price": "free",
+    "account": "optional",
+    "mobile": true,
+    "popularity": 4,
+    "addedAt": "2026-12-07"
+  },
+  {
+    "id": "funtrivia",
+    "name": "FunTrivia",
+    "url": "https://www.funtrivia.com",
+    "description": "One of the oldest trivia sites: 155,000 quizzes and two million questions on thousands of topics.",
+    "category": "trivia",
+    "tags": [
+      "quizzes",
+      "general-knowledge",
+      "multiple-choice"
+    ],
+    "formats": [
+      "unlimited",
+      "daily"
+    ],
+    "price": "free",
+    "account": "optional",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-07"
+  },
+  {
+    "id": "triviaplaza",
+    "name": "Triviaplaza",
+    "url": "https://www.triviaplaza.com",
+    "description": "Graded trivia quizzes on pop music, movies, geography, science, literature and more.",
+    "category": "trivia",
+    "tags": [
+      "quizzes",
+      "multiple-choice"
+    ],
+    "formats": [
+      "unlimited"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 2,
+    "addedAt": "2026-12-07"
+  },
+  {
+    "id": "protobowl",
+    "name": "Protobowl",
+    "url": "https://protobowl.com",
+    "description": "Real-time quiz bowl: questions are read out word by word and you buzz in as soon as you know the answer.",
+    "category": "trivia",
+    "tags": [
+      "quiz-bowl",
+      "buzzer",
+      "competitive"
+    ],
+    "formats": [
+      "unlimited",
+      "multiplayer"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-07"
+  },
+  {
+    "id": "learnedleague",
+    "name": "LearnedLeague",
+    "url": "https://www.learnedleague.com",
+    "description": "The famous invitation-only trivia league: six questions a day in seasons of head-to-head matches. You need an invite from a current player.",
+    "category": "trivia",
+    "tags": [
+      "league",
+      "general-knowledge",
+      "competitive"
+    ],
+    "formats": [
+      "daily",
+      "multiplayer"
+    ],
+    "price": "free",
+    "account": "required",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-07"
+  },
+  {
+    "id": "puzzgrid",
+    "name": "PuzzGrid",
+    "url": "https://puzzgrid.com",
+    "description": "Only Connect-style walls: sort 16 clues into four groups of four, with thousands of player-made grids.",
+    "category": "trivia",
+    "tags": [
+      "groups",
+      "lateral-thinking",
+      "user-made"
+    ],
+    "formats": [
+      "unlimited",
+      "timed"
+    ],
+    "price": "free",
+    "account": "optional",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-07"
+  },
+  {
+    "id": "bored-panda-trivia",
+    "name": "Bored Panda Daily Trivia",
+    "url": "https://www.boredpanda.com/daily-trivia/",
+    "description": "A set of daily quizzes on history, geography, words and famous people, refreshed every day.",
+    "category": "trivia",
+    "tags": [
+      "general-knowledge",
+      "multiple-choice"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 2,
+    "addedAt": "2026-12-07"
+  },
+  {
+    "id": "artle",
+    "name": "Artle",
+    "url": "https://www.nga.gov/artle.html",
+    "description": "The National Gallery of Art's daily game: name the artist from one of their works, with a new work revealed after each guess.",
+    "category": "trivia",
+    "tags": [
+      "art",
+      "artists",
+      "paintings"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-07"
+  },
+  {
+    "id": "pinpoint",
+    "name": "Pinpoint",
+    "url": "https://www.linkedin.com/games/pinpoint",
+    "description": "Five clue words appear one at a time. Name the category that links them in as few as you can.",
+    "category": "words",
+    "tags": [
+      "categories",
+      "lateral-thinking"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "required",
+    "mobile": true,
+    "popularity": 4,
+    "addedAt": "2026-12-07"
+  },
+  {
+    "id": "crossclimb",
+    "name": "Crossclimb",
+    "url": "https://www.linkedin.com/games/crossclimb",
+    "description": "Solve trivia clues for words that differ by one letter, put them in order as a ladder, then crack the two ends.",
+    "category": "words",
+    "tags": [
+      "ladders",
+      "clues"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "required",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-07"
+  },
+  {
+    "id": "nyt-mini",
+    "name": "The Mini Crossword",
+    "url": "https://www.nytimes.com/crosswords/game/mini",
+    "description": "A tiny 5×5 New York Times crossword you can finish in a minute or two.",
+    "category": "words",
+    "tags": [
+      "crosswords",
+      "clues"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "optional",
+    "mobile": true,
+    "popularity": 5,
+    "addedAt": "2026-12-07"
+  },
+  {
+    "id": "lizard-point",
+    "name": "Lizard Point Quizzes",
+    "url": "https://lizardpoint.com",
+    "description": "More than 200 map quizzes: click the country, state or province asked for until you can place them all.",
+    "category": "geography",
+    "tags": [
+      "maps",
+      "quizzes",
+      "countries"
+    ],
+    "formats": [
+      "unlimited"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-07"
+  },
+  {
+    "id": "flagdle",
+    "name": "Flagdle",
+    "url": "https://flagdle.com",
+    "description": "Guess the flag of the day in eight tries, then play bonus rounds about the country.",
+    "category": "flags",
+    "tags": [
+      "flags",
+      "countries"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 2,
+    "addedAt": "2026-12-07"
+  },
+  {
+    "id": "movie-grid",
+    "name": "Movie Grid",
+    "url": "https://moviegrid.io",
+    "description": "A 3×3 grid of film clues: pick a movie that fits both its row and its column.",
+    "category": "movies",
+    "tags": [
+      "films",
+      "grid",
+      "rare-answers"
+    ],
+    "formats": [
+      "daily"
+    ],
+    "price": "free",
+    "account": "none",
+    "mobile": true,
+    "popularity": 3,
+    "addedAt": "2026-12-07"
   }
 ]

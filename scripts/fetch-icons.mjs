@@ -2,7 +2,6 @@
 // Icons are stored in the repo so visitors' browsers never contact the game sites until they click Play.
 // Usage: node scripts/fetch-icons.mjs [game-id ...]   (no ids = all games missing an icon; --force = refetch all)
 import { mkdir, readFile, rm, writeFile } from 'node:fs/promises'
-import { iconWidth } from './icon-size.mjs'
 
 const root = new URL('../', import.meta.url)
 const games = JSON.parse(await readFile(new URL('src/data/games.json', root), 'utf8'))
@@ -57,12 +56,34 @@ async function candidates(html, base) {
   return [...new Set(found.map((f) => f.url))]
 }
 
-const MIN_SIZE = 128 // smaller icons look blurry in our tiles; such games get a crisp letter tile instead
+// Icon files we never use, per game; the next-best icon (often a small favicon) is used instead.
+// No AI-generated artwork on Guessworld, and no placeholders that aren't the game's own logo.
+const BLOCKED = {
+  maptap: [/android-chrome-|maptap-maskable|apple-touch-icon/], // its app icons are an AI-looking globe
+  tradle: [/logo(192|512)\.png/], // the default React logo, not Tradle's
+  factle: [/frontofficesports\.com/], // only the publisher's logo is offered, not Factle's
+  wheretaken: [/cover-main/], // a wide banner, not an icon
+  sportsdle: [/sportsdle\.com/], // every icon it offers is a glossy rendered goat that looks AI-generated
+  // these sites only offer their publisher's logo, not the game's own
+  'factle-sports': [/frontofficesports\.com/],
+  pinpoint: [/licdn\.com|linkedin\.com/],
+  crossclimb: [/licdn\.com|linkedin\.com/],
+  'connections-sports': [/athletic\.svg|nytimes\.com\/favicon/],
+  artle: [/nga\.gov\/favicon/],
+}
+
+// Icons added by hand that the script must leave alone, with where they came from.
+const MANUAL = {
+  seterra: 'App Store icon; the site sits on geoguessr.com and serves GeoGuessr\'s favicon',
+  factmap: 'saved through a browser: the site blocks scripts with a security check',
+  'trivia-crack': 'App Store icon (Etermax); the site builds everything with JavaScript',
+}
 
 async function fetchIcon(game) {
   const page = await fetch(game.url, { headers: UA, redirect: 'follow', signal: AbortSignal.timeout(15000) })
   const html = page.ok ? await page.text() : ''
   for (const url of await candidates(html, page.url || game.url)) {
+    if (BLOCKED[game.id]?.some((re) => re.test(url))) continue
     try {
       const res = await fetch(url, { headers: UA, signal: AbortSignal.timeout(15000) })
       const type = res.headers.get('content-type')?.split(';')[0].trim() ?? ''
@@ -70,7 +91,6 @@ async function fetchIcon(game) {
       if (!res.ok || !ext) continue // not an image (e.g. an HTML error page)
       const bytes = Buffer.from(await res.arrayBuffer())
       if (bytes.length < 100) continue
-      if ((iconWidth(bytes, ext) ?? MIN_SIZE) < MIN_SIZE) continue
       const file = `icons/${game.id}.${ext}`
       await writeFile(new URL(`public/${file}`, root), bytes)
       return { file, from: url }
@@ -81,7 +101,7 @@ async function fetchIcon(game) {
   return null
 }
 
-const todo = games.filter((g) => (only.length ? only.includes(g.id) : force || !icons[g.id]))
+const todo = games.filter((g) => !MANUAL[g.id] && (only.length ? only.includes(g.id) : force || !icons[g.id]))
 const results = await Promise.all(todo.map(async (g) => [g, await fetchIcon(g).catch(() => null)]))
 for (const [g, r] of results) {
   if (r) {
@@ -91,7 +111,7 @@ for (const [g, r] of results) {
   } else {
     if (icons[g.id]) await rm(new URL(`public/${icons[g.id]}`, root), { force: true })
     delete icons[g.id]
-    console.warn(`miss  ${g.id.padEnd(14)} (no icon of ${MIN_SIZE}px+; shows a letter tile)`)
+    console.warn(`miss  ${g.id.padEnd(14)} (no usable icon; shows a letter tile)`)
   }
 }
 const sorted = Object.fromEntries(Object.entries(icons).sort(([a], [b]) => a.localeCompare(b)))
